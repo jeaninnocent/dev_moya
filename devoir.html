@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Simulation Score Match</title>
+    <link rel="stylesheet" href="devoir.css">
+</head>
+<body>
+
+    <h1>Simulation Score Match</h1>
+
+    <div id="name">
+        <div>
+            <img class="logo" src="https://tse3.mm.bing.net/th/id/OIP.0-ESEKNDgS-r5nHJDzeQugHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"><br>
+            <span id="equipe1">Barça</span>
+        </div>
+        <div>
+            <img class="logo" src="https://upload.wikimedia.org/wikipedia/fr/thumb/c/c7/Logo_Real_Madrid.svg/1200px-Logo_Real_Madrid.svg.png" alt="Logo Real Madrid"><br>
+            <span id="equipe2">Real</span>
+        </div>
+    </div>
+
+    <div id="scores">
+        <p id="scoreBarça">5</p>
+        <p id="scoreReal">0</p>
+    </div>
+
+    <div id="resultat"></div>
+
+    <div id="boutons">
+        <button onclick="vainqueur(equipe1, equipe2)">Résultat</button>
+        <button id="ajout1" onclick="incrementation('scoreBarça')">+1 Barça</button>
+        <button id="ajout2" onclick="incrementation('scoreReal')">+1 Real</button>
+        <button id="reset" onclick="reset()">Remettre à zéro</button>
+    </div>
+
+    <script src="devoir.js"></script>
+
+</body>
+</html>
